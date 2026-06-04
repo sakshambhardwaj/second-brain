@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.secondbrain.article-watcher</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/sakshambhardwaj/Projects/second-brain/scripts/watch-articles.sh</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/Users/sakshambhardwaj/Projects/second-brain/logs/article-watcher.stdout.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/sakshambhardwaj/Projects/second-brain/logs/article-watcher.stderr.log</string>
+</dict>
+</plist>

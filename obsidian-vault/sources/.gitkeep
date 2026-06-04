@@ -1,0 +1,13 @@
+# Drop raw sources here
+
+Articles, transcripts, and web clips land in this folder.
+
+- Use **Obsidian Web Clipper** for articles
+- Voice transcripts go here after whisper processing
+- Do not edit files after ingest — the agent reads them as immutable sources
+
+Example workflow:
+
+1. Clip article → `sources/my-article.md`
+2. Message assistant: "Ingest sources/my-article.md"
+3. Agent updates Mnemon + wiki pages in `entities/`, `concepts/`, `timelines/`
