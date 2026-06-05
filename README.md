@@ -4,19 +4,22 @@ Replication of Dr. Vivian Balakrishnan's **NanoClaw + Mnemon + Obsidian** stack.
 
 | Component | Location | Status |
 |-----------|----------|--------|
-| NanoClaw | `nanoclaw/` | Cloned — run installer next |
-| Mnemon (host) | Homebrew | Installed (`0.1.13`) |
-| Ollama embeddings | `nomic-embed-text` | Pulled |
-| Obsidian vault | `obsidian-vault/` | Scaffolded |
-| Docker Desktop | — | **Required — not installed yet** |
-| Claude Code | — | **Required — not installed yet** |
+| NanoClaw | `nanoclaw/` | Deps installed — **finish `bash nanoclaw.sh`** (API + channel) |
+| Mnemon (host) | Homebrew | Installed + hooks in `nanoclaw/.claude/` |
+| Ollama | `qwen2.5:7b` + embeddings | Pulled |
+| Obsidian vault | `obsidian-vault/` | Live — sources, wiki, executive coaching |
+| Voice pipeline | `scripts/` | Running via launchd watcher |
+| Docker Desktop | — | Installed & running |
+| Claude Code | — | Installed (`claude --version`) |
 
 ## Quick start
 
-1. Read **[PATH-A-SETUP.md](./PATH-A-SETUP.md)** — full checklist in order.
-2. Install Docker Desktop + Claude Code (Step 1 in that doc).
-3. From `nanoclaw/` run: `bash nanoclaw.sh`
-4. In Claude Code inside `nanoclaw/`, run these skills in order:
+**Done locally:** voice memo → Obsidian ingest, executive coaching profile, wiki entities/concepts, Mnemon hooks, launchd watcher.
+
+**You finish (one interactive session):**
+
+1. From `nanoclaw/` run: `bash nanoclaw.sh` (Anthropic API + pair Telegram/WhatsApp)
+2. In Claude Code inside `nanoclaw/`, run these skills in order:
    - `/add-mnemon`
    - `/add-karpathy-llm-wiki`
    - `/add-whatsapp` (or `/add-telegram` to test first)
