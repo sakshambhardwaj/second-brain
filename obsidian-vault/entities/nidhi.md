@@ -13,3 +13,4 @@ Someone involved in updating templates.
 ## Sources
 
 - [[sources/voice-memo-20260605-160136-6-meeting-with-pacs-on-refactored-report.md]]
+- [[sources/voice-memo-20260609-160151-9-weekly-update-pacs-d2c-project.md]]

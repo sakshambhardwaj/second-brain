@@ -25,3 +25,11 @@ Path A scaffold created. Ready for first ingest.
 ## [2026-06-05] voice-memo | Meeting with PACS on refactored Report
 
 - Source: `sources/voice-memo-20260605-160136-6-meeting-with-pacs-on-refactored-report.md`
+
+## [2026-06-09] voice-memo | Weekly Update PACS D2C Project
+
+- Source: `sources/voice-memo-20260609-160151-9-weekly-update-pacs-d2c-project.md`
+
+## [2026-06-09] voice-memo | 360F Hiring call
+
+- Source: `sources/voice-memo-20260609-163635-10-360f-hiring-call.md`
